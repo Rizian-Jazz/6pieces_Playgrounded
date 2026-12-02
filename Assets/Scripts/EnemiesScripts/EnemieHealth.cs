@@ -16,6 +16,16 @@ public class EnemieHealth : EnemieManager
         enemyCurrentHealth = EnemyHealth;
         enemieSpawn = FindFirstObjectByType<EnemieSpawn>();
         playerLevel = FindFirstObjectByType<PlayerLevel>();
+        if(isSimple)
+        {
+            EnemyHealth = 100;
+            EnemyDamage = 5;
+        }
+        else
+        {
+            EnemyHealth = 200;
+            EnemyDamage = 10;
+        }
     }
     
     public override void OnCollisionEnter2D(Collision2D collision)
@@ -45,12 +55,16 @@ public class EnemieHealth : EnemieManager
         enemyCurrentHealth -= amount;
         if (enemyCurrentHealth <= 0)
         {
-        
+            isDead = true;
+            if (enemieSpawn != null)
+            {
+                enemieSpawn.currentEnemies -= 1;
+            }
             Instantiate(playerLevel.XPOrbPrefab, transform.position, Quaternion.identity);
             Debug.Log("Enemy morreu");
+            
+            anim.SetBool("IsDead?", true);
             Destroy(gameObject);
-            enemieSpawn.currentEnemies -= 1;
-            isDead = true;
             
         }
         yield return new WaitForSeconds(damageCooldown);
