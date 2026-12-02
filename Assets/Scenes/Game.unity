@@ -630,7 +630,7 @@ Transform:
   m_GameObject: {fileID: 694727617}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.09176, y: -2.63444, z: 0}
+  m_LocalPosition: {x: 5.09176, y: -2.63444, z: -0.55}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2344,8 +2344,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6fdc922f2016494596c071cfd652935, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemieSpawn
-  enemie1Prefab: {fileID: 0}
-  enemie2Prefab: {fileID: 0}
+  enemie1Prefab: {fileID: 3629471712531788287, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
+  enemie2Prefab: {fileID: 3629471712531788287, guid: 98e9ea8041d0b6244bae59593de60b62, type: 3}
   EnemieToSpaw: {fileID: 0}
   spawnPoint: {fileID: 0}
   spawnCooldown: 2
