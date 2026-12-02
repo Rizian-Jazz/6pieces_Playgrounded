@@ -65,7 +65,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Walking
-  m_Speed: 1
+  m_Speed: 0.13
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: 5172355707956131006}
@@ -78,7 +78,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 09ddca6f44591cb4b98dcfd7fd94bca5, type: 2}
+  m_Motion: {fileID: 7400000, guid: 6ad3f49f7cb468e4fb4c16fe9bb353a8, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 

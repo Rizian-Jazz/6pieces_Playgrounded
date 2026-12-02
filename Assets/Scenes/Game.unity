@@ -1837,63 +1837,6 @@ MonoBehaviour:
   XPValue: 0
   XPBar: {fileID: 1867786975}
   XPOrbPrefab: {fileID: 6024258788165280074, guid: f6339e2957b10784f9975902fc0128dd, type: 3}
---- !u!1001 &1451603320
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 3629471712531788287, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_Name
-      value: Enemie1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.46056
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.78305
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7921982847009745787, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
 --- !u!1 &1474342503
 GameObject:
   m_ObjectHideFlags: 0
@@ -2401,13 +2344,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6fdc922f2016494596c071cfd652935, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemieSpawn
-  enemiePrefab: {fileID: 3629471712531788287, guid: de0d55f84b2541745a93f4182bdd8af0, type: 3}
+  enemie1Prefab: {fileID: 0}
+  enemie2Prefab: {fileID: 0}
+  EnemieToSpaw: {fileID: 0}
   spawnPoint: {fileID: 0}
   spawnCooldown: 2
   maxEnemies: 100
   distanceToSpawn: 10
   currentEnemies: 0
   enemieManager: {fileID: 0}
+  playerLevel: {fileID: 0}
 --- !u!1 &2088810879
 GameObject:
   m_ObjectHideFlags: 0
@@ -2492,4 +2438,3 @@ SceneRoots:
   m_Roots:
   - {fileID: 1511491673}
   - {fileID: 1270443700}
-  - {fileID: 1451603320}

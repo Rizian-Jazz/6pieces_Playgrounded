@@ -200,7 +200,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemieHealth
   rb: {fileID: 0}
   player: {fileID: 0}
-  speed: 2
+  speed: 2.4
   anim: {fileID: 2057744129192177969}
   isSimple: 1
   EnemyHealth: 100
