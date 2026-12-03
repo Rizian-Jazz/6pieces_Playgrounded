@@ -22,6 +22,11 @@ public class Loot : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             isLootCollected = true;
+            TempBuff buffScript = collision.GetComponent<TempBuff>();
+            if (buffScript != null)
+            {
+                buffScript.ApplyBuff();
+            }
             Destroy(gameObject);
         }
     }

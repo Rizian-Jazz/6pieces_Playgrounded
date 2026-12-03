@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3396690058105228436}
   - component: {fileID: 1532603722564394300}
   - component: {fileID: 58192817534293756}
+  - component: {fileID: 2661112963044799223}
   m_Layer: 0
   m_Name: Loot
   m_TagString: Untagged
@@ -203,3 +204,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2661112963044799223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 793059830625134704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99446a2f5dff4b348a7dd140ba089efa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TempBuff
+  isBuffActive: 0
