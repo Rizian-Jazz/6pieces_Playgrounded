@@ -171,6 +171,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HomingShots
   bulletSpeed: 5
   rotationSpeed: 100
-  bulletDamage: 50
+  bulletDamage: 20
   rb: {fileID: 0}
   target: {fileID: 0}

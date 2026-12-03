@@ -6,14 +6,14 @@ public class XPtoPlayer : MonoBehaviour
     public bool isFollowing = false;
     public Transform playerTransform;
     private Rigidbody2D rb;
-    public float VelocidadeXP = 5f;
+    public float VelocidadeXP = 1f;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
     }
 
-    void Update()
+    void FixedUpdate()
     {
         if (!isFollowing || playerTransform == null) return;
 
