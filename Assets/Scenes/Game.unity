@@ -2233,7 +2233,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a91530ceecd1b44d9245ab8b25275f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerLevel
-  currentLevel: 10
+  currentLevel: 1
   currentXP: 0
   xpToNextLevel: 100
   XPValue: 0
